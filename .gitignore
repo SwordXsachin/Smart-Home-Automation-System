@@ -1,0 +1,20 @@
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+*.ipch
+*.pdb
+*.ilk
+*.obj
+*.exe
+
+# g++ / clang build output
+smart_home
+a.out
+*.o
+
+# Data file created when the program runs
+smart_home_data.txt
